@@ -11,6 +11,15 @@ The list of full papers can be found on my <a href="/CV_details.pdf"> [CV] </a> 
 Selected Papers
 =====
 \*corresponding author
+
+* DRTS: Decomposition-based Retrieval for Time Series Forecasting<br/>
+Xingming Yao, Shifeng Xie, <strong>Jiangming Liu</strong>\*.<br/>
+In <em>Findings of WSDM</em>. 2026.
+
+* Adaptive-Margin Masking and Restoration for Balanced Multimodal Learning <br/>
+Guangbin Zhang, Zheyang Luo, <strong>Jiangming Liu</strong>\*.<br/>
+In <em>NeurIPS</em>. 2026.
+
 * <a href="https://arxiv.org/abs/2506.02827">TO-GATE: Clarifying Questions and Summarizing Responses with Trajectory Optimization for Eliciting Human Preference
 </a> <br/>
 Yulin Dou, <strong>Jiangming Liu</strong>\*.<br/>
@@ -46,7 +55,7 @@ In <em>Proceedings of NAACL-HLT</em>. 2021.
 
 * <a href="https://direct.mit.edu/coli/article/doi/10.1162/coli_a_00406/98515/Universal-Discourse-Representation-Structure"> Universal Discourse Representation Structure Parsing</a> <br/> 
 <strong>Jiangming Liu</strong>\*, Shay B. Cohen, Mirella Lapata, Johan Bos. <br/>
-<em>Computational Linguistics </em>. 2021.
+<em>Computational Linguistics</em>. 2021.
 
 * <a href="https://www.aclweb.org/anthology/2020.acl-main.416.pdf">Dscorer: A Fast Evaluation Metric for Discourse Representation Structure Parsing</a> <br/>
 <strong>Jiangming Liu</strong>\*, Shay B. Cohen, Mirella Lapata. <br/>
@@ -56,7 +65,7 @@ In <em>Proceedings of ACL</em>. 2020.
 
 * <a href="https://www.aclweb.org/anthology/2020.emnlp-main.245/">Multi-Step Inference for Reasoning Over Paragraphs</a> <br/>
 <strong>Jiangming Liu</strong>, Matt Gardner\*, Shay B. Cohen, Mirella Lapata. <br/>
-In <em>Proceedings of EMNLP </em>. 2020.
+In <em>Proceedings of EMNLP</em>. 2020.
 <!-- In <em>Proceedings of the conference on Empirical Methods in Natural Language Processing (EMNLP)</em>. 2020. -->
 <!-- <a href="https://www.aclweb.org/anthology/2020.emnlp-main.245.bib">[bib]</a> <a href="https://github.com/LeonCrashCode/allennlp/tree/transf-exp1">[code]</a> -->
 
@@ -68,7 +77,7 @@ In <em>Proceedings of ACL</em>. 2019.
 
 * <a href="https://www.aclweb.org/anthology/W19-1203">Discourse Representation Structure Parsing with Recurrent Neural Networks and the Transformer Model</a><br/>
 <strong>Jiangming Liu</strong>, Shay B. Cohen, Mirella Lapata.<br/>
-In <em>Proceedings of IWCS </em> <span style="color:red"> Winner System</span>.
+In <em>Proceedings of IWCS</em>. <span style="color:red"> Winner System</span>.
 <!-- In <em>Proceedings of the Shared Task on Semantic Parsing of the International Conference on Computational Semantics (IWCS)</em>. 2019. <span style="color:red">Winner System</span>. -->
 
 * <a href="http://aclweb.org/anthology/P18-1040">Discourse Representation Structure Parsing</a><br/>
@@ -90,11 +99,11 @@ In <em>Proceedings of IWPT</em>. 2017.
 
 * <a href="https://www.aclweb.org/anthology/Q17-1004">Shift-Reduce Constituent Parsing with Neural Lookahead Features</a> <br/>
 <strong>Jiangming Liu</strong>, Yue Zhang\*. <a href="https://www.aclweb.org/anthology/papers/Q/Q17/Q17-1004.bib">[bib]</a> <a href="https://github.com/LeonCrashCode/LookAheadFeature">[code]</a><br/>
-<em>Transactions of the Association of Computational Linguistics </em>. 2017.
+<em>Transactions of the Association of Computational Linguistics</em>. 2017.
 
 * <a href="https://www.aclweb.org/anthology/E17-2091">Attention Modeling for Targeted Sentiment</a> <br/>
 <strong>Jiangming Liu</strong>, Yue Zhang\*.<br/>
-In <em>Proceedings of EACL </em>. 2017.
+In <em>Proceedings of EACL</em>. 2017.
 <!-- In <em>Proceedings of the Conference of the European Chapter of the Association for Computational Linguistics (EACL)</em>. 2017. -->
 <!--  <a href="https://www.aclweb.org/anthology/papers/E/E17/E17-2091.bib">[bib]</a> <a href="https://github.com/LeonCrashCode/AttentionTargetSentiment">[code]</a> -->
 
