@@ -14,7 +14,7 @@ Selected Papers
 
 * DRTS: Decomposition-based Retrieval for Time Series Forecasting<br/>
 Xingming Yao, Shifeng Xie, <strong>Jiangming Liu</strong>\*.<br/>
-In <em>Findings of WSDM</em>. 2026.
+In <em>Findings of WSDM</em>. 2027.
 
 * Adaptive-Margin Masking and Restoration for Balanced Multimodal Learning <br/>
 Guangbin Zhang, Zheyang Luo, <strong>Jiangming Liu</strong>\*.<br/>
