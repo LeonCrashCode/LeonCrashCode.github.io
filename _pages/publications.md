@@ -12,6 +12,10 @@ Selected Papers
 =====
 \*corresponding author
 
+* AutoQ: Reasoning Elicitation for Mathematical Problem Solving<br/>
+Shengjie Dong, Yulin Dou, <strong>Jiangming Liu</strong>\*.<br/>
+In <em>Proceedings of the AAAI Conference on Artificial Intelligence</em>. 2027.
+
 * DRTS: Decomposition-based Retrieval for Time Series Forecasting<br/>
 Xingming Yao, Shifeng Xie, <strong>Jiangming Liu</strong>\*.<br/>
 In <em>Findings of WSDM</em>. 2027.
