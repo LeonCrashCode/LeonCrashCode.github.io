@@ -20,15 +20,16 @@ In <em>Proceedings of the AAAI Conference on Artificial Intelligence</em>. 2027.
 Xingming Yao, Shifeng Xie, <strong>Jiangming Liu</strong>\*.<br/>
 In <em>Findings of WSDM</em>. 2027.
 
-* Adaptive-Margin Masking and Restoration for Balanced Multimodal Learning <br/>
+* <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/151071">Adaptive-Margin Masking and Restoration for Balanced Multimodal Learning
+</a> <br/>
 Guangbin Zhang, Zheyang Luo, <strong>Jiangming Liu</strong>\*.<br/>
 In <em>NeurIPS</em>. 2026.
 
 * <a href="https://arxiv.org/abs/2506.02827">TO-GATE: Clarifying Questions and Summarizing Responses with Trajectory Optimization for Eliciting Human Preference
 </a> <br/>
 Yulin Dou, <strong>Jiangming Liu</strong>\*.<br/>
-In <em>Proceedings of AAAI</em>. 2026. 
-<!-- In <em>Proceedings of the AAAI Conference on Artificial Intelligence </em>. 2026. -->
+In <em>Proceedings of the AAAI Conference on Artificial Intelligence </em>. 2026.
+<!-- In <em>Proceedings of AAAI</em>. 2026. -->
 
 * <a href="https://arxiv.org/abs/2510.15412">Large-scale User Game Lifecycle Representation Learning
 </a> <br/>
